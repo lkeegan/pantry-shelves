@@ -1,0 +1,11 @@
+__pycache__/
+.ruff_cache/
+
+# Generated CAD, drawings, video and temporary build directories
+/output/
+/output-*/
+.pantry-build-*/
+.pantry-video-*/
+
+# Conversation previews
+/work/

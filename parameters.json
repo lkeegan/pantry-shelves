@@ -1,0 +1,32 @@
+{
+  "depth": 160,
+  "layout_gap": 180,
+  "exploded": {"horizontal": 94, "vertical": 93, "shelf_forward": 115, "batten_back": 48},
+  "joinery": {"depth": 5, "front_stop": 15, "width_clearance": 0.15, "stop_clearance": 0.15,
+              "chamfer": 1.5, "chamfer_end_margin": 2},
+  "units": [
+    {"id": "L", "name": "Large", "support": "wall", "width": 1202, "height": 1200, "upright_thickness": 23,
+     "cap_thickness": 23, "shelf_thickness": 16, "column_weights": [1, 1, 1],
+     "shelf_bottoms": [[200, 435, 725, 970], [255, 540, 810, 1020], [170, 395, 660, 925]]},
+    {"id": "S", "name": "Small", "support": "floor", "upper_restraint_batten": true, "bottom_panel": false,
+     "width": 600, "height": 1700, "upright_thickness": 23,
+     "cap_thickness": 16, "shelf_thickness": 16, "column_weights": [1],
+     "shelf_bottoms": [[205, 435, 690, 945, 1200, 1450]]}
+  ],
+  "batten": {"section": 60, "end_inset": 0},
+  "stock": {
+    "kerf": 3, "end_trim": 5, "edge_trim": 2, "defect_margin": 5, "minimum_saved_offcut": 150,
+    "survey_complete": false,
+    "batches": [
+      {"prefix": "A", "quantity": 4, "length": 1700, "width": 330, "thickness": 23},
+      {"prefix": "B", "quantity": 9, "length": 840, "width": 350, "thickness": 16}
+    ],
+    "board_overrides": {},
+    "offcuts": []
+  },
+  "loads": {
+    "gravity_m_s2": 9.81, "all_surfaces_kg_per_m2": 156.25,
+    "child_kg": 20, "child_vertical_multiplier": 2, "child_outward_multiplier": 1,
+    "assumed_density_kg_m3": 750, "illustrative_E_MPa": 8000, "deflection_span_ratio": 240
+  }
+}
