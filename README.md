@@ -1,6 +1,6 @@
 # Floating pantry shelves
 
-This project generates two open-backed shelving carcasses, workshop drawings, and a reclaimed-stock cut plan. The 1202 × 1200 × 160 large unit hangs on solid-wood rear battens. The 600 × 1700 × 160 small unit stands on its two uprights, with 205 mm clear under the lowest shelf and an anti-tip batten tucked under the top at the rear. All fabrication dimensions are in millimetres.
+This project generates two open-backed shelving carcasses, workshop drawings, and a reclaimed-stock cut plan. The 1202 × 1200 × 160 large unit hangs on solid-wood rear battens. The 580 × 1700 × 160 small unit stands on its two uprights, with 205 mm clear under the lowest shelf and an anti-tip batten tucked under the top at the rear. All fabrication dimensions are in millimetres.
 
 After generating the package, open the [assembly plans](output/assembly.pdf) for front, side, top, isometric and exploded views. The large unit is on pages 1–2 and the floor-standing unit is on pages 3–4.
 
@@ -14,7 +14,7 @@ After generating the package, open the [assembly plans](output/assembly.pdf) for
 | Joinery | Rear-open, square-ended housings stop 15 short of the front. The mating end notches extend 15.15 back from the front. Cap housings at the outside ends open laterally at the edges. The 0.15 width and stop clearances are nominal trial-fit values. | Confirm cutter, squaring method, actual fit after acclimation, adhesive and clamping approach. Verify remaining wood and grain around the cuts. |
 | Edge finish | Stopped 1.5 × 45° front bevels leave a 2 mm end margin. Upright arrises skip shelf shoulder heights. Matching end features have square bearing faces. | Confirm the desired finish and shoulder fit on a sample. |
 | Wood and use | Species, grade, defects, moisture and mechanical properties are unknown. The structural report uses an assumed all-surface payload, illustrative stiffness and simultaneous child screening forces. | Establish real pantry loads, credible climb actions, allowable deflection, long-term creep, and verified timber, joint and assembly capacities. |
-| Wall and mounts | Two rectangular battens are modeled for the large unit. The small unit uses a separate 554 × 60 × 60 batten behind the top compartment. The wall screws pass through the batten toward the rear. The batten also needs a positive connection to the carcass. | Verify both screw groups, local timber stresses, floor bearing, skirting clearance and the load path into the wall. Fixing details and capacities require a site-specific check. |
+| Wall and mounts | Two rectangular battens are modeled for the large unit. The small unit uses a separate 534 × 60 × 60 batten behind the top compartment. The wall screws pass through the batten toward the rear. The batten also needs a positive connection to the carcass. | Verify both screw groups, local timber stresses, floor bearing, skirting clearance and the load path into the wall. Fixing details and capacities require a site-specific check. |
 
 ## Reproduce the package
 
@@ -77,5 +77,7 @@ The cut planner places width-preserving strips from the reference long edge and 
 The machining drawing datum is the minimum X, rear Y=0 and minimum Z corner of each part's uncut blank in its modeled orientation. Upright grain follows Z, while shelf, cap and batten grain follows X. Machine the housings and square their stopped ends, then cut matching front notches. Dry assemble the uprights and shelves with the shelves feeding from the rear. Fit the continuous top panels over the upper ends and the large bottom panel over the lower ends. Use the stopped bevel runs on the drawing to leave the seating surfaces intact. The mounting drawings show batten positions and the wall plane. Connection drilling depends on the approved hardware layout.
 
 For the wide carcass, 1250 mm of jaw opening leaves 48 mm total for pads across the width and 50 mm along the height. Dry-fit with the actual pads and cauls, and check that both joints on all twelve shelves seat fully and the diagonals match. Clamp across the uprights for the shelf glue-up, then reuse the clamps along the height to seat the top and bottom panels. Fit the mounting battens after the carcass glue-up.
+
+For the tall carcass, 600 mm clamps leave 8 mm of clearance across the 580 mm width with a 6 mm pad on each jaw. Dry-fit with the clamps near the top, middle and bottom. Once the shelf joints have cured, clamp the cap against the highest shelf with the jaws close to the uprights.
 
 The generator validates solid geometry, seated housing fits and offsets, assembled and exploded interference, sampled insertion paths, dimensions, stock placement and export round trips. The structural report uses theoretical demands and illustrative deflections. Verified capacities still depend on the surveyed timber, connections, wall and installed assembly.

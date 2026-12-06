@@ -9,7 +9,7 @@
      "cap_thickness": 23, "shelf_thickness": 16, "column_weights": [1, 1, 1],
      "shelf_bottoms": [[200, 435, 725, 970], [255, 540, 810, 1020], [170, 395, 660, 925]]},
     {"id": "S", "name": "Small", "support": "floor", "upper_restraint_batten": true, "bottom_panel": false,
-     "width": 600, "height": 1700, "upright_thickness": 23,
+     "width": 580, "height": 1700, "upright_thickness": 23,
      "cap_thickness": 16, "shelf_thickness": 16, "column_weights": [1],
      "shelf_bottoms": [[205, 435, 690, 945, 1200, 1450]]}
   ],
